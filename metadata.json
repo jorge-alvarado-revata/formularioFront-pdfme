@@ -1,0 +1,6 @@
+{
+  "name": "Solicitud SCTR — La Positiva EPS",
+  "description": "Aplicación minimalista para el llenado y visualización en tiempo real de la Solicitud de Atención Médica SCTR de La Positiva EPS con pdfme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
